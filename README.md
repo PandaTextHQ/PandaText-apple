@@ -2,8 +2,10 @@
 
 This is the Swift package for PandaText's text views on iOS 18 and macOS 15 or later. The documentation is at [pandatext.dev](https://pandatext.dev).
 
+PandaText is a technology preview in alpha, and its API can still change.
+
 ```swift
-.package(url: "https://github.com/PandaTextHQ/PandaText-apple", exact: "0.1.0")
+.package(url: "https://github.com/PandaTextHQ/PandaText-apple", exact: "0.2.0")
 ```
 
 The repository holds only the package manifest. The two xcframeworks it names are on the release of the same version at [PandaTextHQ/pandatext](https://github.com/PandaTextHQ/pandatext), where the examples are too.
