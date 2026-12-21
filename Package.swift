@@ -1,7 +1,7 @@
 // swift-tools-version: 6.0
 import PackageDescription
 
-let version = "0.2.0"
+let version = "0.2.1"
 let release = "https://github.com/PandaTextHQ/pandatext/releases/download/v\(version)"
 
 let package = Package(
@@ -22,7 +22,7 @@ let package = Package(
         .binaryTarget(
             name: "PandaTextView",
             url: "\(release)/PandaTextView.xcframework.zip",
-            checksum: "d2ef1f354c1d3e422b574bc3750bbc043f56c0c3b72631fb4953e9e295a975b1"
+            checksum: "7067648f85b167a18f59012a358d07b6710b17fbfabb9f2d65d06922ff0520f1"
         ),
     ]
 )
